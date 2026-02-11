@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDSTRADING | Premium Vehicle Sales</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">EDS<span>TRADING</span></a>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" data-i18n="nav-home">Home</a></li>
+                    <li><a href="#inventory" data-i18n="nav-stock">Stock</a></li>
+                    <li><a href="#about" data-i18n="nav-about">About</a></li>
+                    <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="lang-toggle" class="btn-outline">
+                    <i class="fa-solid fa-globe"></i> <span id="current-lang">JP</span>
+                </button>
+                <div class="mobile-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 data-i18n="hero-title">Find Your Dream Car</h1>
+                <p data-i18n="hero-subtitle">Premium vehicles for export and local sales in Nara.</p>
+                <a href="#inventory" class="btn-primary" data-i18n="cta-inventory">View Inventory</a>
+            </div>
+        </section>
+
+        <section id="inventory" class="section inventory">
+            <div class="container">
+                <h2 class="section-title" data-i18n="section-inventory">Latest Arrivals</h2>
+                <div class="vehicle-grid" id="vehicle-grid">
+                    <!-- Vehicle Items will be inserted by JS -->
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title" data-i18n="nav-about">About Us</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p data-i18n="about-text">We are dedicated to providing the highest quality vehicles to our customers. Located in Yamatotakada, Nara, we serve both local and international clients with transparency and trust.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title" data-i18n="nav-contact">Contact Us</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <h3 data-i18n="contact-address">Address</h3>
+                        <p>143-39 Tsukiyama, Yamatotakada-shi, Nara-ken 635-0071</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fa-solid fa-phone"></i>
+                        <h3 data-i18n="contact-phone">Phone</h3>
+                        <p><a href="tel:+810745274172">Landline: +81 0745-27-4172</a></p>
+                        <p><a href="tel:+817017882266">Mobile: +81 70-1788-2266</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fa-solid fa-envelope"></i>
+                        <h3 data-i18n="contact-email">Email</h3>
+                        <p><a href="mailto:info@edstrading.com">info@edstrading.com</a></p> <!-- Placeholder -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">EDS<span>TRADING</span></div>
+            <p>&copy; <span id="year"></span> EDSTRADING. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
